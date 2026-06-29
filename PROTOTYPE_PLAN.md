@@ -16,17 +16,17 @@ Everything else should stay secondary until this loop feels good.
 
 ### In Scope
 
-- [ ] Prebuilt sample encounter
-- [ ] Three or four sample characters with fixed dice pools
-- [ ] Roll all player dice at once
-- [ ] Select or drag dice onto targets
-- [ ] Validate placement rules
-- [ ] Advance clocks based on die color
-- [ ] Trigger unresolved threat consequences at end of round
-- [ ] Show a clear event log
-- [ ] Reset encounter
-- [ ] Start next round
-- [ ] Build as a static web app suitable for itch.io or GitHub Pages
+- [x] Prebuilt sample encounter
+- [x] Three or four sample characters with fixed dice pools
+- [x] Roll all player dice at once
+- [x] Select or drag dice onto targets
+- [x] Validate placement rules
+- [x] Advance clocks based on die color
+- [x] Trigger unresolved threat consequences at end of round
+- [x] Show a clear event log
+- [x] Reset encounter
+- [x] Start next round
+- [x] Build as a static web app suitable for itch.io or GitHub Pages
 
 ### Out Of Scope For First Prototype
 
@@ -46,44 +46,44 @@ Everything else should stay secondary until this loop feels good.
 
 Dice have two axes:
 
-- [ ] Color determines effect.
-- [ ] Size and rolled value determine whether the die can be placed.
+- [x] Color determines effect.
+- [x] Size and rolled value determine whether the die can be placed.
 
 Effect values:
 
-- [ ] White die = 1 progress
-- [ ] Red die = 3 progress
-- [ ] Black die = 5 progress
+- [x] White die = 1 progress
+- [x] Red die = 3 progress
+- [x] Black die = 5 progress
 
 Supported die sizes:
 
-- [ ] d6
-- [ ] d8
-- [ ] d10
-- [ ] d12
+- [x] d6
+- [x] d8
+- [x] d10
+- [x] d12
 
 Placement rule:
 
-- [ ] A die can be placed on a target if its rolled value is greater than or equal to the target threshold.
+- [x] A die can be placed on a target if its rolled value is greater than or equal to the target threshold.
 
 Example:
 
-- [ ] A black d6 that rolls `4` can be placed on a threshold `4` target and deals `5` progress.
-- [ ] A white d10 that rolls `8` is easier to place but only deals `1` progress.
+- [x] A black d6 that rolls `4` can be placed on a threshold `4` target and deals `5` progress.
+- [x] A white d10 that rolls `8` is easier to place but only deals `1` progress.
 
 ### Targets And Clocks
 
 Targets should support:
 
-- [ ] ID
-- [ ] Name
-- [ ] Clock size
-- [ ] Current progress
-- [ ] Threshold
-- [ ] Optional allowed die colors
-- [ ] Optional lock requirements
-- [ ] Optional end-of-round consequence
-- [ ] Completed state
+- [x] ID
+- [x] Name
+- [x] Clock size
+- [x] Current progress
+- [x] Threshold
+- [x] Optional allowed die colors
+- [x] Optional lock requirements
+- [x] Optional end-of-round consequence
+- [x] Completed state
 
 ## Sample Encounter
 
@@ -91,62 +91,62 @@ Use a combat encounter first because it is easiest to understand visually.
 
 ### Sample Characters
 
-- [ ] Barbarian: few black dice, high impact
-- [ ] Rogue: many white dice, flexible low impact
-- [ ] Fighter: mixed white/red dice
+- [x] Barbarian: few black dice, high impact
+- [x] Rogue: many white dice, flexible low impact
+- [x] Fighter: mixed white/red dice
 - [ ] Cleric or Marshal: support-focused dice and one support ability
 
 ### Sample Targets
 
-- [ ] Orc Shaman: low threshold, dangerous consequence
-- [ ] Orc Bodyguard: must be bypassed before the shaman can be damaged
-- [ ] Orc Warrior A: basic clock
-- [ ] Orc Warrior B: basic clock
-- [ ] Incoming Threat: defense clock players can spend dice on to reduce end-of-round damage
+- [x] Orc Shaman: low threshold, dangerous consequence
+- [x] Orc Bodyguard: must be bypassed before the shaman can be damaged
+- [x] Orc Warrior A: basic clock
+- [x] Orc Warrior B: basic clock
+- [x] Incoming Threat: defense clock players can spend dice on to reduce end-of-round damage
 
 ## Interface Plan
 
 ### Main Screen
 
-- [ ] Top bar with round number
-- [ ] Roll button
-- [ ] End round button
-- [ ] Reset encounter button
-- [ ] Left area with player panels and dice trays
-- [ ] Center encounter board with clocks and targets
-- [ ] Right area with rules summary
-- [ ] Right area with event log
+- [x] Top bar with round number
+- [x] Roll button
+- [x] End round button
+- [x] Reset encounter button
+- [x] Left area with player panels and dice trays
+- [x] Center encounter board with clocks and targets
+- [x] Right area with rules summary
+- [x] Right area with event log
 - [ ] Bottom area or inline controls for support actions
 
 ### Interaction
 
 Start with click-to-place because it is simpler and more reliable than drag-and-drop, especially on mobile.
 
-- [ ] Click a die to select it
-- [ ] Click a target to attempt placement
-- [ ] Show selected die state clearly
-- [ ] Reject invalid placement with a short explanation
-- [ ] Allow placed dice to be reviewed
+- [x] Click a die to select it
+- [x] Click a target to attempt placement
+- [x] Show selected die state clearly
+- [x] Reject invalid placement with a short explanation
+- [x] Allow placed dice to be reviewed
 - [ ] Decide whether placed dice can be undone during the same round
 
 Invalid placement messages:
 
-- [ ] "Needs 4+"
-- [ ] "Requires red or black die"
-- [ ] "Locked by Bodyguard"
-- [ ] "Die has already been placed"
-- [ ] "Target is already complete"
+- [x] "Needs 4+"
+- [x] "Requires red or black die"
+- [x] "Locked by Bodyguard"
+- [x] "Die has already been placed"
+- [x] "Target is already complete"
 
 ## Tech Plan
 
 Use:
 
-- [ ] Vite
-- [ ] React
-- [ ] TypeScript
-- [ ] Plain CSS or CSS modules
-- [ ] No backend
-- [ ] No database
+- [x] Vite
+- [x] React
+- [x] TypeScript
+- [x] Plain CSS or CSS modules
+- [x] No backend
+- [x] No database
 
 Suggested file structure:
 
@@ -202,44 +202,44 @@ type Target = {
 
 ### 1. Project Scaffold
 
-- [ ] Create Vite/React/TypeScript app
-- [ ] Add basic app layout
-- [ ] Add sample data
-- [ ] Add initial styling
-- [ ] Confirm production build works
+- [x] Create Vite/React/TypeScript app
+- [x] Add basic app layout
+- [x] Add sample data
+- [x] Add initial styling
+- [x] Confirm production build works
 
 ### 2. Dice Rolling
 
-- [ ] Render sample characters
-- [ ] Render character dice pools
-- [ ] Roll all dice
-- [ ] Show die color
-- [ ] Show die size
-- [ ] Show rolled value
-- [ ] Prevent placement before dice are rolled
+- [x] Render sample characters
+- [x] Render character dice pools
+- [x] Roll all dice
+- [x] Show die color
+- [x] Show die size
+- [x] Show rolled value
+- [x] Prevent placement before dice are rolled
 
 ### 3. Placement Rules
 
-- [ ] Select die
-- [ ] Select target
-- [ ] Validate threshold
-- [ ] Validate allowed colors
-- [ ] Validate lock state
-- [ ] Validate completed targets
-- [ ] Apply progress from die color
-- [ ] Mark die as placed
-- [ ] Log successful placements
-- [ ] Log rejected placements
+- [x] Select die
+- [x] Select target
+- [x] Validate threshold
+- [x] Validate allowed colors
+- [x] Validate lock state
+- [x] Validate completed targets
+- [x] Apply progress from die color
+- [x] Mark die as placed
+- [x] Log successful placements
+- [x] Log rejected placements
 
 ### 4. Clocks And Consequences
 
-- [ ] Render target clocks visually
-- [ ] Show current progress and max progress
-- [ ] Mark completed targets
-- [ ] Resolve end-of-round consequences
-- [ ] Skip consequences from completed targets
-- [ ] Reset placed dice at start of next round
-- [ ] Increment round counter
+- [x] Render target clocks visually
+- [x] Show current progress and max progress
+- [x] Mark completed targets
+- [x] Resolve end-of-round consequences
+- [x] Skip consequences from completed targets
+- [x] Reset placed dice at start of next round
+- [x] Increment round counter
 
 ### 5. Support Actions
 
